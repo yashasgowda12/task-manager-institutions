@@ -1,4 +1,4 @@
-# Institution Kanban Task Management System
+# Kanban Task Management System
 
 A production-quality, role-based institutional task and workflow management platform built with **Python 3.11+**, **Django 5**, **MySQL 8**, **Bootstrap 5**, **SortableJS**, and **Chart.js** using strictly free and open-source tools.
 
